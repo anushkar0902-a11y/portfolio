@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anushka Singh's MBA portfolio — Finance and Business Operations.">
+  <title>Anushka Singh | MBA Portfolio</title>
+  <style>
+    :root{--navy:#0b1730;--navy2:#12274a;--blue:#5ea8ff;--sky:#cde8ff;--cream:#f7f5f0;--ink:#16233b;--muted:#64748b;--white:#fff;--line:rgba(255,255,255,.14);--shadow:0 24px 70px rgba(5,19,45,.18)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(11,23,48,.94);backdrop-filter:blur(14px);color:white;border-bottom:1px solid var(--line)}
+    .nav-inner{max-width:1160px;margin:auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--blue)}
+    .nav-links{display:flex;gap:15px;align-items:center;flex-wrap:wrap;font-size:.84rem;color:#dbe7f8}
+    .nav-links a:hover{color:var(--blue)}
+    .hero{background:radial-gradient(circle at 82% 18%,rgba(94,168,255,.22),transparent 28%),linear-gradient(135deg,var(--navy),var(--navy2));color:white;overflow:hidden}
+    .hero-inner{max-width:920px;margin:auto;padding:95px 24px 105px;display:flex;flex-direction:column;align-items:flex-start}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#a9d5ff;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--blue)}
+    h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.04;letter-spacing:-2px;margin:20px 0}
+    h1 span{color:var(--blue)}
+    .hero p{max-width:720px;color:#d5e1f2;font-size:1.08rem}
+    .hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;padding:12px 19px;border-radius:999px;font-weight:750;font-size:.93rem;transition:.2s;border:1px solid transparent}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--blue);color:#07162e}
+    .btn-outline{border-color:#7e9cbe;color:white}
+    .stats{display:flex;flex-wrap:wrap;gap:25px;margin-top:40px}
+    .stat{border-left:2px solid var(--blue);padding-left:13px}.stat strong{display:block;font-size:1.35rem}.stat span{color:#bacbe1;font-size:.8rem}
+    section{padding:80px 24px}
+    .container{max-width:1160px;margin:auto}
+    .section-head{max-width:760px;margin-bottom:38px}
+    .kicker{color:#2877c9;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.76rem}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;letter-spacing:-1px;margin:9px 0 14px;color:var(--navy)}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px}
+    .panel{background:white;border:1px solid #e7eaf0;border-radius:22px;padding:27px;box-shadow:0 12px 35px rgba(20,38,68,.05)}
+    .panel h3{color:var(--navy);margin-bottom:12px;font-size:1.18rem}
+    .focus-list{display:grid;gap:14px}
+    .focus-item{display:flex;gap:13px;align-items:flex-start}
+    .iconbox{flex:0 0 38px;height:38px;border-radius:12px;background:#eaf4ff;color:#2169b4;display:grid;place-items:center;font-weight:800}
+    .focus-item p{color:var(--muted);font-size:.92rem}
+    .meta-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .meta-pill{background:#f1f5f9;color:#334155;border-radius:8px;padding:5px 10px;font-size:.8rem;font-weight:600}
+    .section-dark{background:var(--navy);color:white}
+    .section-dark h2{color:white}.section-dark .section-head p{color:#bdcce0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+    .card{background:white;color:var(--ink);border:1px solid #e6eaf1;border-radius:20px;padding:25px;transition:.25s}
+    .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .section-dark .card{background:#13294c;border-color:#28415f;color:white}
+    .card .tag{display:inline-block;border-radius:999px;padding:5px 10px;background:#e8f3ff;color:#1d67ae;font-size:.74rem;font-weight:800;margin-bottom:13px}
+    .section-dark .card .tag{background:#24456d;color:#bfe0ff}
+    .card h3{font-size:1.12rem;margin-bottom:9px}.card p,.card li{font-size:.91rem;color:var(--muted)}
+    .section-dark .card p,.section-dark .card li{color:#c0cfe2}
+    .card ul{padding-left:18px;margin-top:10px}.card li+li{margin-top:5px}
+    .highlight-box{background:linear-gradient(135deg,#0f2347,#173363);color:white;border-radius:22px;padding:28px;margin-bottom:26px;border:1px solid #28487a}
+    .highlight-box .tag{display:inline-block;border-radius:999px;padding:5px 12px;background:#24456d;color:#bfe0ff;font-size:.75rem;font-weight:800;margin-bottom:12px}
+    .highlight-box h3{font-size:1.3rem;margin-bottom:10px;color:white}
+    .highlight-box p{color:#d5e2f5;font-size:.95rem}
+    .timeline{display:grid;gap:17px}
+    .timeline-item{display:grid;grid-template-columns:195px 1fr;gap:24px;padding:24px;background:white;border:1px solid #e8eaf0;border-radius:18px}
+    .date{font-size:.84rem;font-weight:800;color:#2877c9;line-height:1.45}.timeline-item h3{color:var(--navy);margin-bottom:5px}.timeline-item p{color:var(--muted);font-size:.94rem}
+    .skill-badge{display:inline-block;margin-top:10px;font-size:.76rem;font-weight:700;color:#1e5aa8;background:#edf5ff;padding:4px 10px;border-radius:6px}
+    .edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .edu{background:white;border:1px solid #e8eaf0;border-radius:18px;padding:22px}
+    .edu .year{font-size:.78rem;font-weight:800;color:#2877c9;letter-spacing:.5px}.edu h3{margin:8px 0 5px;color:var(--navy)}.edu p{font-size:.91rem;color:var(--muted)}
+    .edu .grade{display:inline-block;margin-top:8px;font-size:.8rem;font-weight:700;color:#0f4c81;background:#e8f3ff;padding:3px 10px;border-radius:999px}
+    .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .skill-group{background:white;border:1px solid #e8eaf0;border-radius:20px;padding:24px}
+    .skill-group h3{margin-bottom:15px;color:var(--navy)}
+    .chips{display:flex;flex-wrap:wrap;gap:9px}
+    .chip{background:#edf5ff;color:#244c78;border:1px solid #d9eaff;border-radius:999px;padding:7px 12px;font-size:.83rem;font-weight:650}
+    .contact{background:linear-gradient(135deg,#e9f3ff,#f9f7f1)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .contact-link{display:flex;gap:12px;align-items:center;padding:15px 0;border-bottom:1px solid #e3e9f1;overflow-wrap:anywhere}
+    .contact-link:last-child{border-bottom:0}
+    .contact-icon{width:40px;height:40px;border-radius:12px;background:#d9ecff;color:#1b68b4;display:grid;place-items:center;font-weight:900;flex-shrink:0}
+    footer{background:#081225;color:#aebed2;text-align:center;padding:24px;font-size:.86rem}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:850px){.hero-inner{padding-top:60px;text-align:center;align-items:center}.hero .eyebrow{justify-content:center}.hero p{margin:auto}.hero-buttons,.stats{justify-content:center;margin-left:auto;margin-right:auto}.about-grid,.cards,.contact-grid{grid-template-columns:1fr}.nav-inner{flex-direction:column;gap:10px}.nav-links{justify-content:center;gap:12px}.timeline-item{grid-template-columns:1fr;gap:7px}.edu-grid,.skills-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home">ANUSHKA<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">Objective</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#mba-module1">Module 1</a>
+        <a href="#mba-module2">Module 2</a>
+        <a href="#activity5">Activity 5</a>
+        <a href="#positions">Leadership</a>
+        <a href="#skills">Skills</a>
+        <a href="#workshops">Courses</a>
+        <a href="#contact">Connect</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <div class="eyebrow">MBA (Finance &amp; Operations) · DEI Agra</div>
+      <h1>Hi, I'm<br><span>Anushka Singh.</span></h1>
+      <p>Building a career in Finance and Business Operations by applying accounting foundations, financial modelling, design thinking research, and analytical skills to practical business challenges.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#mba-module2">Explore Module 2 Journey ↗</a>
+        <a class="btn btn-outline" href="#activity5">GlowPop Activity 5</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>MBA (Year 1)</strong><span>Finance &amp; Operations</span></div>
+        <div class="stat"><strong>B.Com. (Hons.)</strong><span>Corporate Accounting &amp; Law</span></div>
+        <div class="stat"><strong>Finance &amp; Ops</strong><span>Career Focus</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal visible">
+        <div class="kicker">Career Objective &amp; Competencies</div>
+        <h2>Building a career in Finance and Business Operations.</h2>
+        <p>Pursuing an MBA in Finance and Operations at Dayalbagh Educational Institute (D.E.I.), Agra, backed by an honours degree in Corporate Accounting &amp; Law and hands-on financial analysis and field research projects.</p>
+      </div>
+      <div class="about-grid">
+        <div class="panel reveal visible">
+          <h3>Career Objective</h3>
+          <p class="muted">To build a career in <b>Finance and Business Operations</b>, applying my accounting and analytical skills in a practical business environment.</p>
+          <div class="meta-pills">
+            <span class="meta-pill">DOB: 05/09/2005</span>
+            <span class="meta-pill">Gender: Female</span>
+            <span class="meta-pill">Agra, Uttar Pradesh, India</span>
+          </div>
+          <h3 style="margin-top:22px">Interests &amp; Hobbies</h3>
+          <p class="muted" style="font-size:.92rem"><b>Financial Markets:</b> Personal investment in stocks and following business news to understand market trends and business developments.</p>
+          <p class="muted" style="font-size:.92rem;margin-top:8px"><b>Animal Welfare:</b> Supporting animal welfare NGOs through donations and caring for the well-being of animals.</p>
+        </div>
+        <div class="panel reveal visible">
+          <h3>Academic Knowledge &amp; Skills Acquired</h3>
+          <div class="focus-list">
+            <div class="focus-item">
+              <div class="iconbox">01</div>
+              <div><b>Financial Statements &amp; GST</b><p>Prepared financial statements, analysed cost variations, and applied GST compliance concepts.</p></div>
+            </div>
+            <div class="focus-item">
+              <div class="iconbox">02</div>
+              <div><b>Statistical &amp; Financial Modelling</b><p>Applied statistical methods and financial modelling to interpret business data.</p></div>
+            </div>
+            <div class="focus-item">
+              <div class="iconbox">03</div>
+              <div><b>Cybersecurity &amp; Data Protection</b><p>Identified basic cybersecurity practices, data protection methods, and common online security threats.</p></div>
+            </div>
+            <div class="focus-item">
+              <div class="iconbox">04</div>
+              <div><b>Research &amp; Presentations</b><p>Prepared academic reports, organised research findings, and developed presentation skills.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" style="background:#eef3f8">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Education</div>
+        <h2>Academic Qualifications</h2>
+        <p>Strong academic foundation in commerce, accounting, finance, and operations.</p>
+      </div>
+      <div class="edu-grid">
+        <div class="edu reveal">
+          <div class="year">2026 – 2028 · YEAR 1 (PURSUING)</div>
+          <h3>Master of Business Administration (MBA)</h3>
+          <p>Specialization: <b>Finance and Operations</b> · Dayalbagh Educational Institute (D.E.I.), Agra</p>
+          <span class="grade">Pursuing</span>
+        </div>
+        <div class="edu reveal">
+          <div class="year">2022 – 2026</div>
+          <h3>Bachelor of Commerce (B.Com.)</h3>
+          <p>Specialization: <b>Corporate Accounting &amp; Law</b> · Dayalbagh Educational Institute (D.E.I.), Agra</p>
+          <span class="grade">First Division</span>
+        </div>
+        <div class="edu reveal">
+          <div class="year">2022</div>
+          <h3>Class XII (CBSE) — Commerce</h3>
+          <p>Shivalik Cambridge College, Agra</p>
+          <span class="grade">First Division</span>
+        </div>
+        <div class="edu reveal">
+          <div class="year">2020</div>
+          <h3>Class X (CBSE) — General</h3>
+          <p>Shivalik Cambridge College, Agra</p>
+          <span class="grade">First Division</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" style="background:#fff">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Internships &amp; Projects</div>
+        <h2>Practical Experience &amp; Applied Projects</h2>
+        <p>Hands-on work spanning financial statement analysis, GST retail impact, product costing, supply chain operations, and front-office coordination.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="tag">Oct '26 – Ongoing · MBA Group Project</span>
+          <h3>GlowPop</h3>
+          <p>Working on product costing, financial feasibility, resource planning, and operational requirements for a hydrating facial gel upcycled from ash gourd rinds.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">July '26 – Ongoing · MBA Project</span>
+          <h3>KiranaSync</h3>
+          <p>Proposed a shared procurement, record-organisation, and delivery model to reduce purchasing costs and improve decision-making for local kirana stores.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Nov '26 · Financial Analysis Project</span>
+          <h3>Reliance Industries Ltd.</h3>
+          <p>Analysed FY23–FY25 financial statements, profitability, debt, and key financial ratios using MS Excel.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">July '25 – May '26 · B.Com. Project</span>
+          <h3>D-Mart Retail GST Study</h3>
+          <p>Analysed the impact of GST on product pricing, tax calculations, billing, and consumer purchases in retail operations.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">May – June '23 · Internship</span>
+          <h3>Agra Computers Home</h3>
+          <p>Managed admission enquiries, student counselling, front-office coordination, and administrative documentation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="mba-module1" style="background:#eef3f8">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">MBA Module 1 · Foundation</div>
+        <h2>My Entrepreneurial Journey (Module 1)</h2>
+        <p>A structured learning arc under the mentorship of Ms. Pranu Sharma, progressing from self-awareness to designing a practical business solution.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="tag">Step 1</span>
+          <h3>Entrepreneurial Intent</h3>
+          <p>Completed a 26-question baseline self-assessment survey to reflect on my personal motivation and initial orientation toward entrepreneurship.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 2</span>
+          <h3>Sensing the Environment</h3>
+          <p>Analysed Kirana shops in Bodla, identifying real systemic issues such as stock-outs, paper-based "udhaar" credit, and high wholesale prices.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 3A</span>
+          <h3>Founder Interaction 1</h3>
+          <p>Learned the value of resilience, humility, and moving past the "I am the best" ego from Mr. Dhruv Khanna (Data Resolve Technologies).</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 3B</span>
+          <h3>Founder Interaction 2</h3>
+          <p>Discovered the power of frugal MDF home prototyping and the value of scaling via incubation centers from Mr. Achintya Sharma (Amiach Tech).</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 4</span>
+          <h3>Resilience Analysis</h3>
+          <p>Studied how Google founders adapted after Excite refused to buy them for $750,000, pivoting to create their highly successful AdWords model.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 5</span>
+          <h3>DEI Innovation Challenge</h3>
+          <p>Designed "KiranaSync", a frugal B2B demand aggregation and shared local delivery network utilising WhatsApp to help local retailers achieve economies of scale.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="mba-module2" style="background:#fff">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">MBA Module 2 · Design Thinking &amp; Field Validation</div>
+        <h2>Module 2 Entrepreneurial Journey</h2>
+        <p>Deepening field validation through Design Thinking (AEIOU, User Journey Mapping, Look–Ask–Try), primary kirana survey &amp; interviews in Bodla, a 5–7 year Entrepreneurial Career Roadmap, and finalising GlowPop for Modules III &amp; IV.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="tag">Step 2(1)</span>
+          <h3>Problem Identification &amp; Selection</h3>
+          <p>Evaluated 5 systemic retail challenges in Bodla—unorganised wholesale pricing, manual paper "udhaar" tracking, delivery bottlenecks, evening stock-outs, and cluttered shelves—shortlisting wholesale pricing and manual credit tracking.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 2(2)</span>
+          <h3>AEIOU &amp; User Journey Mapping</h3>
+          <p>Mapped the 5-stage shopkeeper workflow (Selling/Credit, Recording, Buying Stock, Checking Profit, Deciding) and uncovered that 15 of 20 retailers use handwritten registers and struggle to extract profit, fast-selling, or dues insights.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 3</span>
+          <h3>From Insight to Impact (5–7 Year Plan)</h3>
+          <p>Built a reverse-engineered roadmap (Next 90 Days → 6 Months → Year 1 Pilot → Year 3 Growth → Year 5–7 Venture) inspired by founder Mr. Manendra Singh (HostelBee &amp; Tooro) to build a small-business analytics &amp; reporting support venture.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 4</span>
+          <h3>Kirana Survey &amp; Field Study (Bodla)</h3>
+          <p>Conducted a structured market research survey and face-to-face interviews across 20 independent kirana shopkeepers in Bodla, Agra (C1–C20), examining record-keeping methods, review frequency, profit/expense tracking difficulties, and willingness to adopt simple, affordable, confidential reporting support.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Step 5</span>
+          <h3>Finalising GlowPop for Modules III &amp; IV</h3>
+          <p>Evaluated GlowPop alongside a staff-attendance tracker and student meal boxes; selected GlowPop (cold-extracted ash gourd rind hydrating gel at ₹179 for 80g) based on near-zero petha unit rind costs and a 50-student survey.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="activity5" style="background:#eef3f8">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">External Examination · Activity 5 (Group Project)</div>
+        <h2>Startup Interaction &amp; GlowPop Venture Presentation</h2>
+        <p>Collaborative 9-member group project connecting insights from our 19 October 2026 in-person interaction with <b>Mr. Manendra Singh (Founder &amp; CEO, HostelBee &amp; Tooro)</b> to our circular bio-skincare venture, <b>GlowPop</b>.</p>
+      </div>
+
+      <div class="highlight-box reveal">
+        <span class="tag">My Contribution in the 9-Member Group Project</span>
+        <h3>Requirement 2 — The Entrepreneurial Journey: Learning by Doing</h3>
+        <p>In our 9-member group project, my core contribution was analysing and presenting Mr. Manendra Singh’s ground-level founder journey across five key milestones—from his <b>Zoology academic roots</b> and <b>self-taught web coding</b> with zero external funding, to spotting campus broker friction, executing <b>door-to-door hostel onboarding</b> in Agra, and leveraging earned trust to expand into <b>Tooro</b>—distilling three actionable principles for our venture: <i>Practical Over Perfect</i>, <i>Adaptable Learner</i>, and <i>Daily Execution</i>.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="tag">Founder Insights</span>
+          <h3>HostelBee &amp; Tooro Learnings</h3>
+          <p>Translated Mr. Manendra Singh’s zero-funding persistence, face-to-face vendor trust building, and rapid complaint-driven iteration into operating discipline for early-stage execution.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">90-Day Pilot Plan</span>
+          <h3>Simple-but-Safe Execution</h3>
+          <p>Applied the <i>Start Simple</i> and <i>Stone-Carving</i> mindsets to design a 50-unit glass-jar pilot sourced from Noori Gate &amp; Belanganj petha units, validated via DEI lab stability &amp; patch testing before campus trials.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Field Evidence</span>
+          <h3>AEIOU &amp; 50-Student Survey</h3>
+          <p>Backed product positioning (80g non-sticky, fragrance-free gel at ₹179) with commuter journey mapping and primary survey data showing strong preference for dye-free cooling within a student budget.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="positions" style="background:#fff">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Positions Held &amp; Community Development</div>
+        <h2>Leadership, Coordination &amp; Fieldwork</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="date">SEP '26 – PRESENT</div>
+          <div>
+            <h3>Course Coordinator — TCMC Finance &amp; Accounting Course</h3>
+            <p>Managed batch scheduling, created internal communication initiatives, and improved coordination among participants.</p>
+            <span class="skill-badge">Coordination · Leadership</span>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="date">MAR '23</div>
+          <div>
+            <h3>Fieldwork Volunteer — Unnat Bharat Abhiyan 2.0</h3>
+            <p>Conducted grassroots rural engagement and collected survey data, demonstrating social responsibility and teamwork.</p>
+            <span class="skill-badge">Teamwork · Field Research</span>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="date">APR '21 – MAR '22</div>
+          <div>
+            <h3>Class XII Class Monitor</h3>
+            <p>Managed classroom coordination, handled assigned responsibilities, and assisted teachers in daily activities.</p>
+            <span class="skill-badge">Leadership · Classroom Coordination</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Technical &amp; Soft Skills</div>
+        <h2>Tools, Analytics &amp; Professional Strengths</h2>
+        <p>Core accounting software, data analysis tools, and interpersonal strengths.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3>Technical Skills</h3>
+          <div class="chips">
+            <span class="chip">MS Excel</span>
+            <span class="chip">Tally 9.0 ERP with GST</span>
+            <span class="chip">Basics of Python</span>
+            <span class="chip">Basics of Pandas</span>
+            <span class="chip">Basics of HTML</span>
+            <span class="chip">Basics of SQL</span>
+            <span class="chip">Basics of Power BI</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Soft Skills</h3>
+          <div class="chips">
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Business Presentations</span>
+            <span class="chip">Communication</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Domain Competencies</h3>
+          <div class="chips">
+            <span class="chip">Financial Statement Analysis</span>
+            <span class="chip">Cost Variation Analysis</span>
+            <span class="chip">GST Compliance</span>
+            <span class="chip">Financial Modelling</span>
+            <span class="chip">Design Thinking &amp; AEIOU</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Languages Known</h3>
+          <div class="chips">
+            <span class="chip">English — Excellent</span>
+            <span class="chip">Hindi — Excellent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshops" style="background:#fff">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Courses, Workshops &amp; Certifications</div>
+        <h2>Continuous Learning &amp; Skill Development</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="tag">Oct '26 · DEI</span>
+          <h3>Design Thinking Workshop</h3>
+          <p>Learned problem identification, reframing, and validation using AEIOU, Journey Mapping, and Look-Ask-Try tools.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Sep '26 · DEI</span>
+          <h3>Resume Format Workshop</h3>
+          <p>Learned resume structuring, professional formatting, and effective presentation of academic qualifications and skills.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Aug '26 · DEI</span>
+          <h3>The Science of Habit Formation</h3>
+          <p>Completed a 4-hour workshop on habit-building techniques and strategies for developing consistent routines.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">July '26 · NIELIT CCC</span>
+          <h3>IT Fundamentals (NSQF Level-2)</h3>
+          <p>Completed 90-hour NSQF Level-2 training on spreadsheets and digital financial tools.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">May '23 · OpenWeaver</span>
+          <h3>Digital &amp; AI Readiness</h3>
+          <p>Developed functional micro-projects using Python and Pandas for data interpretation.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Jan '22 – June '23 · Agra Computers Home</span>
+          <h3>Advanced IT Diploma</h3>
+          <p>18-month technical coursework with practical application of Tally 9.0 ERP.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Dec 2021 · SBI Mutual Fund</span>
+          <h3>Financial Literacy</h3>
+          <p>Participated in an intensive module to understand retail investment avenues and mutual fund portfolio allocation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" style="background:#f7f9fc">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Achievements &amp; Co-Curricular</div>
+        <h2>Community Service &amp; Discipline</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="tag">Jul '22 – May '24</span>
+          <h3>National Service Scheme (NSS)</h3>
+          <p>Developed awareness of social responsibility, teamwork, and community service through sustained participation.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Jan '23</span>
+          <h3>Republic Day Parade Participant</h3>
+          <p>Represented the Commerce Faculty in the 26 January Parade, strengthening discipline, teamwork, and coordination skills.</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Dec '22</span>
+          <h3>NSS Camp, Teaching &amp; Craft Activities</h3>
+          <p>Taught Mathematics to Class VIII students and conducted craft activities for Classes III–IV, developing teaching and communication skills.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">Connect</div>
+        <h2>Let’s get in touch.</h2>
+        <p>Focused on building a career in Finance and Business Operations.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="panel reveal">
+          <a class="contact-link" href="https://www.linkedin.com/in/anushka-singh-234209402" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">in</span>
+            <span><b>LinkedIn Profile</b><br><span class="muted">www.linkedin.com/in/anushka-singh-234209402</span></span>
+          </a>
+          <div class="contact-link">
+            <span class="contact-icon">📍</span>
+            <span><b>Location</b><br><span class="muted">Agra, Uttar Pradesh, India</span></span>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3>Profile Summary</h3>
+          <p class="muted">MBA (Finance &amp; Operations) Year 1 student at Dayalbagh Educational Institute (D.E.I.), Agra, building a career in Finance and Business Operations.</p>
+          <p style="margin-top:14px;font-size:.9rem;color:#334155"><b>DOB:</b> 05/09/2005 &nbsp;|&nbsp; <b>Gender:</b> Female</p>
+          <p style="margin-top:12px;color:#2877c9;font-weight:750">Finance · Operations · Financial Modelling · Tally ERP &amp; Excel</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>© <span id="year">2026</span> Anushka Singh · MBA (Finance &amp; Operations) Portfolio</footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold: 0.12});
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
